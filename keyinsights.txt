@@ -1,0 +1,10 @@
+Views are the primary driver of revenue — higher views lead to higher ad earnings.
+Engagement rate (likes + comments) positively influences revenue quality and performance.
+Watch time is a critical factor — higher retention leads to better monetization.
+Subscriber count has moderate impact, but less than views and engagement.
+Content category affects revenue, with some niches generating higher ad rates.
+Geographical audience matters — countries like US/UK yield higher revenue.
+Device type has minimal influence compared to other features.
+Tree-based models (Random Forest / Gradient Boosting) performed best due to non-linear data patterns.
+Linear models showed lower accuracy, indicating complex relationships in the dataset.
+Revenue prediction depends on a combination of factors, not a single metric.
